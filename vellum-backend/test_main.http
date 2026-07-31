@@ -1,0 +1,40 @@
+# Test your FastAPI endpoints
+
+POST http://127.0.0.1:8000/recognize
+Content-Type: application/json
+
+{
+  "strokes": [],
+  "boundingBox": {"minX": 0, "maxX": 10, "minY": 0, "maxY": 10},
+  "referenceLineY": 5
+}
+
+###
+
+POST http://127.0.0.1:8000/notes
+Content-Type: application/json
+
+{
+  "title": "My First Song",
+  "composer": "User",
+  "rows": [
+    {
+      "id": "row-1",
+"measures": [
+        {
+          "id": "measure-1",
+          "timeSignature": "4/4",
+          "symbols": [
+            {
+              "id": "sym-1",
+              "type": "note",
+              "pitch": "C4",
+              "duration": "quarter",
+              "position": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

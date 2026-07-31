@@ -1,0 +1,16 @@
+export const PAGE = {
+  WIDTH: 794,
+  HEIGHT: 1123,
+  MARGIN_TOP_FIRST: 160,
+  MARGIN_TOP_STANDARD: 38,
+  MARGIN_BOTTOM: 80
+};
+
+export const UX = {
+  GROUPING_DELAY: 800,
+  IDLE_TIMEOUT: 2000
+};
+
+export const STAVE = {
+  DRAWING_BUFFER_LIMIT: 2
+};
